@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create account</title>
+</head>
+<body style = "background-image: url(bg.jpg);">
+    <style>
+        .usern, label,.email,.passw,.buttn{
+            display: flex;
+            justify-content: center;
+            color: orange;
+            cursor: text;
+            padding: 10px;
+        }
+        button{
+            padding: 10px;
+            border: none;
+            border-radius: 30px;
+        }
+        button:hover{
+            cursor: pointer;
+            background-color: orange;
+            transition-duration: 0.5s;
+        }
+        p,a{
+            display:flex;
+            justify-content: center;
+            color: orange;
+        }
+    </style>
+    <p style = "color :red; display: flex; justify-content: center;" id = "message"></p>
+    <h1 style = "display: flex; justify-content: center; color: orange;">Create account</h1>
+    <div class = "usern">
+        <label for = "usern">Create name</label>
+        <input type = "text" placeholder = "Enter name" id = "use">
+    </div>
+    <div class = "email">
+        <label for = "email">Create email</label>
+        <input type="email" id="email" name="email" placeholder ="Enter your email">
+    </div>
+    <div class = "passw">
+        <label for = "passw">Create password</label>
+        <input type = "passw" id = "passw" placeholder = "Enter password">
+    </div>
+    <div class = "buttn">
+    <button onclick = "create()">Create account</button>
+    </div>
+    <p style = "color: orange;">Already have an account?</p>
+    <p><a href = "form.html">Login here</a></p>
+    <script>
+        function create(){
+        let n = document.getElementById("use").value;
+let e = document.getElementById("email").value;
+let p = document.getElementById("passw").value;
+
+if (n.trim() === "" || e.trim() === "" || p.trim() === "") {
+    document.getElementById("message").textContent = "pls fill out all fields";
+    return;
+}
+
+window.location.href = "recipe.html";
+        }
+    </script>
+</body>
+</html>

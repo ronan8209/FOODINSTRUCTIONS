@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOOD INSTRUCTIONS</title>
+</head>
+<body style = "background-image: url(bg.jpg);">
+    <style>
+        h1{
+            display:flex;
+            justify-content: center;
+            color: orange;
+        }
+        .recipes{
+            display:flex;
+            justify-content: center;
+            padding: 10px;
+        }
+        button{
+            margin-right: 10px;
+            border-radius: 30px;
+            border: none;
+        }
+        button:hover{
+            cursor: pointer;
+            background-color: orange;
+            transition-duration: 0.5s;
+        }
+        .bar a{
+            color:white;
+            transition: color 0.5s ease;
+        }
+        .bar a:hover{
+            color: orange;
+        }
+       nav {
+        position: fixed;
+        top: 0;
+        margin: 0;
+  padding: 5px 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+ 
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  margin: 5px;
+}
+
+    </style>
+    <h1>FOOD INSTRUCTIONS</h1>
+    <div class = "recipes">
+        <button onclick = "lasagna()" style = "padding:15px 40px">LASAGNA</button>
+        <button onclick = "spag()"style = "padding:15px 40px">SPAGHETTI</button>
+        <button onclick = "pizza()"style = "padding:15px 40px">PIZZA</button>
+    </div>
+    <nav class = "bar">
+        <ul>
+            <li> <a href = "recipe.html">HOME</a></li>
+            <li><a href = "about.html">ABOUT</a></li>
+            <li><a href = "form.html">LOG OUT</a></li>
+            </ul>
+        </ul>
+    </nav>
+    </nav>
+    <script>
+        function lasagna(){
+            window.location.href = "lasagna1.html";
+        }
+        function spag(){
+            window.location.href = "spag.html";
+        }
+        function pizza(){
+            window.location.href = "pizza.html";
+        }
+        function form(){
+            window.loaction.href = "form.html";
+        }
+    </script>
+    <footer style = "color: white; font-size: 20px; text-align: center; padding: 20px;">Made by me</footer>
+</body>
+</html>

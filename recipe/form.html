@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN</title>
+</head>
+<body style = "background-image: url(bg.jpg)">
+    <style>
+        h1{
+            display: flex;
+            justify-content: center;
+        }
+        .username, label,.password{
+            display: flex;
+            justify-content: center;
+            color: orange;
+            padding: 10px;
+            cursor:text;
+        }
+        p{
+            display: flex;
+            justify-content: center;
+        }
+       .buttonc{
+            display: flex;
+            justify-content: center;
+            padding: 5px;
+            margin-left: auto;
+        }
+        button:hover{
+           background-color: orange;
+            cursor: pointer;
+            transition-duration: 0.5s;
+        }
+        .btnc{
+            border-radius: 30px;
+            padding:15px 40px;
+            border: none;
+        }
+        p a {
+            color: orange;
+        }
+    </style>
+    <p style = "color: red" id = "msg"></p>
+    <h1 style = "color: orange">Login</h1>
+    <div class = "username">
+        <label for = "username">Username</label>
+        <input type = "text" placeholder = "enter username" id = "user">
+    </div>
+    <div class = "password">
+        <label for = "password">Password</label>
+        <input type = "text" placeholder = "enter password" id = "pass">
+    </div>
+    <div class = "buttonc">
+    <button onclick = "home()" class = "btnc">Login</button>
+    </div>
+    <p><a href = "create.html">Create an account</a></p>
+    <script>
+        function home(){
+            let u = document.getElementById("user").value;
+            let p = document.getElementById("pass").value;
+            if (u.trim() === "" || p.trim() === "") {
+            document.getElementById("msg").textContent = "please fill out all fields!";
+             return;
+            }
+             window.location.href = "recipe.html";
+        
+            }
+    </script>
+</body>
+</html>
